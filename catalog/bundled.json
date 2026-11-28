@@ -155,6 +155,28 @@
       "requirements": "Windows x86_64 com WebView2 ou Linux x86_64 com suporte a AppImage.",
       "notice": "Guarde os arquivos .wbs na pasta da biblioteca, separada da instalação.",
       "releases": []
+    },
+    {
+      "id": "mathstruct",
+      "name": "MathStruct",
+      "tagline": "Equações e unidades em uma folha livre.",
+      "summary": "Editor de memórias de cálculo com equações, unidades físicas e gráficos.",
+      "description": "Escreva e revise cálculos na notação matemática, escolha unidades de saída e prepare a memória para impressão em A4.",
+      "category": "Matemática e cálculo",
+      "icon": "openstruct-mark",
+      "color": "#B81740",
+      "website": "https://www.openstruct.com.br/apps/mathstruct",
+      "repository": "https://github.com/ricardocorsini/math-struct",
+      "documentation": "https://github.com/ricardocorsini/math-struct#experimentar",
+      "features": [
+        "Notação visual e entrada linear com variáveis e funções",
+        "Cálculo com unidades e conversão de resultados",
+        "Gráficos, croquis e impressão em A4",
+        "Arquivos .mathstruct e exemplos de engenharia"
+      ],
+      "requirements": "Windows x86_64 ou Linux x86_64 com suporte a AppImage.",
+      "notice": "Confira as unidades de entrada e os resultados da memória antes do uso em projeto.",
+      "releases": []
     }
   ]
 }
