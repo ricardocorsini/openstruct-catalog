@@ -63,6 +63,14 @@
       "publisherRepo": "ricardocorsini/launcher-struct",
       "releaseRepo": "ricardocorsini/openstruct-catalog",
       "keyId": "launcher-packages-v1"
+    },
+    {
+      "id": "whiteboardstruct",
+      "name": "WhiteboardStruct",
+      "sourceRepo": "ricardocorsini/white-board-struct",
+      "publisherRepo": "ricardocorsini/launcher-struct",
+      "releaseRepo": "ricardocorsini/openstruct-catalog",
+      "keyId": "launcher-packages-v1"
     }
   ]
 }
