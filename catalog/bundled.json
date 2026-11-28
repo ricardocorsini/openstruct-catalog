@@ -133,6 +133,28 @@
       "requirements": "Windows x86_64: NSIS por usuário com WebView2 offline. Linux x86_64: AppImage, base Ubuntu 22.04.",
       "notice": "Primeira distribuição alpha para avaliação. Use os modelos de referência e confira as hipóteses, as unidades e os resultados.",
       "releases": []
+    },
+    {
+      "id": "whiteboardstruct",
+      "name": "WhiteboardStruct",
+      "tagline": "Um quadro para cada aula.",
+      "summary": "Quadro branco infinito para aulas e apresentações.",
+      "description": "Desenhe, escreva, cole imagens e conecte as etapas da aula. Salve o quadro completo numa pasta de sua escolha.",
+      "category": "Educação e apresentação",
+      "icon": "openstruct-mark",
+      "color": "#AE184E",
+      "website": "https://www.openstruct.com.br/apps/whiteboardstruct",
+      "repository": "https://github.com/ricardocorsini/white-board-struct",
+      "documentation": "https://github.com/ricardocorsini/white-board-struct#readme",
+      "features": [
+        "Caneta, marca-texto e texto",
+        "Imagens por arquivo, arraste e área de transferência",
+        "Fluxogramas e modo de apresentação",
+        "Arquivo .wbs portátil com imagens e recuperação de rascunhos"
+      ],
+      "requirements": "Windows x86_64 com WebView2 ou Linux x86_64 com suporte a AppImage.",
+      "notice": "Guarde os arquivos .wbs na pasta da biblioteca, separada da instalação.",
+      "releases": []
     }
   ]
 }
