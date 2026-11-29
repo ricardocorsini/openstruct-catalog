@@ -177,6 +177,28 @@
       "requirements": "Windows x86_64 ou Linux x86_64 com suporte a AppImage.",
       "notice": "Confira as unidades de entrada e os resultados da memória antes do uso em projeto.",
       "releases": []
+    },
+    {
+      "id": "revisastruct",
+      "name": "RevisaStruct",
+      "tagline": "Revisão técnica de PDFs.",
+      "summary": "Marcações e apontamentos em pranchas e memórias de cálculo.",
+      "description": "Marque o documento, registre comentários e respostas e exporte uma cópia com relatório ilustrado.",
+      "category": "Revisão de documentos",
+      "icon": "openstruct-mark",
+      "color": "#ED4624",
+      "website": "https://www.openstruct.com.br/apps/revisastruct",
+      "repository": "https://github.com/ricardocorsini/revisa-struct",
+      "documentation": "https://github.com/ricardocorsini/revisa-struct#uso",
+      "features": [
+        "Seis ferramentas de marcação",
+        "Apontamentos por página e situação",
+        "Revisão portátil com PDF original",
+        "Exportação com recortes e comentários"
+      ],
+      "requirements": "Windows x86_64 ou Linux x86_64 com suporte a AppImage.",
+      "notice": "Salve em .revisa para continuar editando os apontamentos.",
+      "releases": []
     }
   ]
 }
