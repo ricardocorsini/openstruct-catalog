@@ -183,7 +183,7 @@
       "name": "RevisaStruct",
       "tagline": "Revisão técnica de PDFs.",
       "summary": "Marcações e apontamentos em pranchas e memórias de cálculo.",
-      "description": "Marque o documento, registre comentários e respostas e exporte uma cópia com relatório ilustrado.",
+      "description": "Agrupe marcações em apontamentos, localize pendências e exporte um parecer pesquisável com recortes.",
       "category": "Revisão de documentos",
       "icon": "openstruct-mark",
       "color": "#ED4624",
@@ -191,10 +191,10 @@
       "repository": "https://github.com/ricardocorsini/revisa-struct",
       "documentation": "https://github.com/ricardocorsini/revisa-struct#uso",
       "features": [
-        "Seis ferramentas de marcação",
-        "Apontamentos por página e situação",
-        "Revisão portátil com PDF original",
-        "Exportação com recortes e comentários"
+        "Chamadas com seta ancorada e destaques ligados ao texto",
+        "Apontamentos agrupados com busca e filtros",
+        "Revisão portátil com o PDF original",
+        "PDF comentado e relatório pesquisável avulso"
       ],
       "requirements": "Windows x86_64 ou Linux x86_64 com suporte a AppImage.",
       "notice": "Salve em .revisa para continuar editando os apontamentos.",
